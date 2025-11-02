@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppMeuCombustivel.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="20">
+
+            <!-- Imagem ilustrativa -->
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="180"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <!-- Campo: Marca -->
+            <Label Text="Marca do Veículo" />
+            <Entry x:Name="txt_marca" Placeholder="Ex: Toyota" />
+
+            <!-- Campo: Modelo -->
+            <Label Text="Modelo do Veículo" />
+            <Entry x:Name="txt_modelo" Placeholder="Ex: Corolla" />
+
+            <!-- Campo: Etanol -->
+            <Label Text="Preço do Etanol" />
+            <Entry x:Name="txt_etanol" Placeholder="R$:" Keyboard="Numeric"/>
+
+            <!-- Campo: Gasolina -->
+            <Label Text="Preço da Gasolina" />
+            <Entry x:Name="txt_gasolina" Placeholder="R$:" Keyboard="Numeric"/>
+
+            <!-- Botão de cálculo -->
+            <Button 
+                Text="Qual compensa mais?" 
+                Clicked="Button_Clicked"
+                BackgroundColor="DarkMagenta"
+                TextColor="White"
+                CornerRadius="10"
+                Padding="10,5"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
